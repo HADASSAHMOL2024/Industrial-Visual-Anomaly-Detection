@@ -1,10 +1,8 @@
-torch
-torchvision
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+torchvision==0.29.2+cpu
+streamlit==1.65.0
+pillow
 numpy
 pandas
-scikit-learn
-matplotlib
-seaborn
-Pillow
-ipython
-jupyter
+plotly

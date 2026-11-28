@@ -1,0 +1,179 @@
+.stApp {
+    background: #080e1a;
+    color: #e2e8f0;
+}
+
+[data-testid="stSidebar"] {
+    background: #0b1220;
+    border-right: 1px solid #1e293b;
+}
+
+.hero {
+    padding: 38px 32px;
+    margin-bottom: 28px;
+    background: linear-gradient(
+        120deg,
+        #101f35,
+        #0b1120
+    );
+    border: 1px solid #23344d;
+    border-radius: 18px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #f1f5f9;
+    letter-spacing: -1.5px;
+    margin: 12px 0;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #94a3b8;
+}
+
+.eyebrow {
+    color: #38bdf8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+[data-testid="stMetric"] {
+    background: #101b2d;
+    padding: 20px;
+    border: 1px solid #23344d;
+    border-radius: 14px;
+}
+
+[data-testid="stMetricValue"] {
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.result {
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.result h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.result small {
+    letter-spacing: 3px;
+    font-size: 10px;
+}
+
+.normal {
+    background: #052e25;
+    border: 1px solid #10b981;
+    color: #34d399;
+}
+
+.defective {
+    background: #350f19;
+    border: 1px solid #ef4444;
+    color: #f87171;
+}
+
+.waiting {
+    background: #101b2d;
+    border: 1px dashed #334155;
+    border-radius: 15px;
+    padding: 45px 20px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.stButton > button {
+    border-radius: 10px;
+    min-height: 46px;
+    font-weight: 600;
+}
+
+.footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 24px 18px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+
+/* Fix metric value truncation */
+
+[data-testid="stMetric"] {
+    padding: 16px 12px;
+    min-width: 0;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(16px, 1.7vw, 28px) !important;
+}
+
+[data-testid="stMetricValue"] > div {
+    font-size: inherit !important;
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 14px !important;
+}
+
+/* Improve main content spacing */
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    max-width: 1450px;
+}
+
+/* Enhanced prediction panel */
+
+.result h2 {
+    font-size: clamp(22px, 2.5vw, 36px);
+    letter-spacing: 1px;
+    overflow-wrap: anywhere;
+}
+
+.result {
+    transition: all 0.3s ease;
+}
+
+.normal {
+    box-shadow: 0 0 25px rgba(16, 185, 129, 0.08);
+}
+
+.defective {
+    box-shadow: 0 0 25px rgba(239, 68, 68, 0.08);
+}
+
+[data-testid="stPlotlyChart"] {
+    background: #101b2d;
+    border: 1px solid #23344d;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+[data-testid="stImage"] img {
+    border-radius: 12px;
+}
+
+[data-testid="stExpander"] {
+    background: #101b2d;
+    border-radius: 10px;
+}
