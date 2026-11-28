@@ -1,0 +1,66 @@
+{
+    "experiment_id": "003",
+    "experiment_name": "Multi-Layer Feature Extraction",
+    "dataset": "MVTec AD",
+    "category": "bottle",
+    "backbone": "ResNet18",
+    "image_size": 320,
+    "batch_size": 16,
+    "feature_layers": [
+        "layer2",
+        "layer3",
+        "layer4"
+    ],
+    "feature_dimension": 896,
+    "training_samples": 209,
+    "testing_samples": 83,
+    "threshold": 3.7565853595733643,
+    "metrics": {
+        "accuracy": 0.927710843373494,
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "f1_score": 0.95,
+        "roc_auc": 0.9936507936507937
+    },
+    "confusion_matrix": [
+        [
+            20,
+            0
+        ],
+        [
+            6,
+            57
+        ]
+    ],
+    "defect_wise_results": {
+        "broken_large": {
+            "Total": 20,
+            "Correct": 20,
+            "Accuracy": 100.0,
+            "Mean_Score": 7.200162267684936,
+            "Incorrect": 0
+        },
+        "broken_small": {
+            "Total": 22,
+            "Correct": 19,
+            "Accuracy": 86.36363636363636,
+            "Mean_Score": 4.6875903389670635,
+            "Incorrect": 3
+        },
+        "contamination": {
+            "Total": 21,
+            "Correct": 18,
+            "Accuracy": 85.71428571428571,
+            "Mean_Score": 6.011709565208072,
+            "Incorrect": 3
+        },
+        "good": {
+            "Total": 20,
+            "Correct": 20,
+            "Accuracy": 100.0,
+            "Mean_Score": 2.4989740014076234,
+            "Incorrect": 0
+        }
+    },
+    "timestamp": "2026-11-28T06:31:58.899745"
+}

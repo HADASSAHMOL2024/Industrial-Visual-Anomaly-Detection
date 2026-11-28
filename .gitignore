@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+data/
+mvtec-ad/
+*.pth
+*.pt
+*.zip
+results/visual_predictions.png
+results/failure_case_analysis.png

@@ -1,0 +1,117 @@
+{
+    "experiment_id": "20261128_063113_246f17",
+    "config": {
+        "experiment_name": "baseline_001",
+        "seed": 42,
+        "dataset_name": "MVTec AD",
+        "category": "bottle",
+        "image_size": 224,
+        "backbone": "resnet18",
+        "batch_size": 32,
+        "learning_rate": 0.0001,
+        "epochs": 10,
+        "precision": "fp32"
+    },
+    "status": "completed",
+    "metrics": {
+        "roc_auc": 0.9936507936507936,
+        "train_samples": 209,
+        "test_samples": 83,
+        "feature_dimension": 512,
+        "normal_mean_score": 3.3751269817352294,
+        "anomaly_mean_score": 7.902185564949399,
+        "accuracy": 0.9036144578313253,
+        "precision": 0.9824561403508771,
+        "recall": 0.8888888888888888,
+        "f1_score": 0.9333333333333333,
+        "threshold": 4.659224510192871,
+        "normal_min_score": 2.9261646270751953,
+        "normal_max_score": 4.9544677734375,
+        "anomaly_min_score": 3.745342254638672,
+        "anomaly_max_score": 13.33671760559082,
+        "false_positives": 1,
+        "false_negatives": 7
+    },
+    "artifacts": {},
+    "created_at": "2026-11-28T06:31:13.596595",
+    "results": {
+        "defect_types": {
+            "broken_large": {
+                "count": 20,
+                "mean_score": 9.083770513534546,
+                "min_score": 5.222666263580322,
+                "max_score": 13.26334285736084
+            },
+            "broken_small": {
+                "count": 22,
+                "mean_score": 5.913147882981733,
+                "min_score": 3.745342254638672,
+                "max_score": 8.297529220581055
+            },
+            "contamination": {
+                "count": 21,
+                "mean_score": 8.860620328358241,
+                "min_score": 3.851221799850464,
+                "max_score": 13.33671760559082
+            },
+            "good": {
+                "count": 20,
+                "mean_score": 3.3751269817352294,
+                "min_score": 2.9261646270751953,
+                "max_score": 4.9544677734375
+            }
+        },
+        "threshold_method": {
+            "method": "leave_one_out_99th_percentile",
+            "threshold": 4.659224510192871,
+            "training_score_mean": 3.199692487716675,
+            "training_score_std": 0.4730150103569031,
+            "training_score_median": 3.1598641872406006
+        },
+        "classification": {
+            "confusion_matrix": [
+                [
+                    19,
+                    1
+                ],
+                [
+                    7,
+                    56
+                ]
+            ],
+            "classification_report": {
+                "Normal": {
+                    "precision": 0.7307692307692307,
+                    "recall": 0.95,
+                    "f1-score": 0.8260869565217391,
+                    "support": 20.0
+                },
+                "Anomaly": {
+                    "precision": 0.9824561403508771,
+                    "recall": 0.8888888888888888,
+                    "f1-score": 0.9333333333333333,
+                    "support": 63.0
+                },
+                "accuracy": 0.9036144578313253,
+                "macro avg": {
+                    "precision": 0.856612685560054,
+                    "recall": 0.9194444444444444,
+                    "f1-score": 0.8797101449275362,
+                    "support": 83.0
+                },
+                "weighted avg": {
+                    "precision": 0.9218086922589142,
+                    "recall": 0.9036144578313253,
+                    "f1-score": 0.9074908328968048,
+                    "support": 83.0
+                }
+            }
+        },
+        "methodology_notes": [
+            "Initial threshold using training samples against the same memory bank was invalid because self-distance was zero.",
+            "Threshold was corrected using leave-one-out nearest-neighbor distances.",
+            "Corrected threshold uses the 99th percentile of leave-one-out training scores."
+        ]
+    },
+    "completed_at": "2026-11-28T06:31:46.176215"
+}
