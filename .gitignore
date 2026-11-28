@@ -10,3 +10,12 @@ mvtec-ad/
 *.zip
 results/visual_predictions.png
 results/failure_case_analysis.png
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.vscode/
+deployment/memory_bank.pt
+samples/
