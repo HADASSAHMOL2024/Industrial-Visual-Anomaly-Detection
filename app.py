@@ -420,6 +420,7 @@ if page == "Visual Inspection":
         """, unsafe_allow_html=True)
 
 
+
 # ==================== PERFORMANCE ANALYTICS ====================
 
 elif page == "Performance Analytics":
@@ -621,3 +622,23 @@ st.markdown("""
     Deep Learning · Computer Vision · Intelligent Inspection
 </div>
 """, unsafe_allow_html=True)
+
+st.divider()
+
+st.caption(
+    "Dataset: MVTec Anomaly Detection Dataset (MVTec AD) — "
+    "Bottle Category. © MVTec Software GmbH. "
+    "Licensed under CC BY-NC-SA 4.0."
+)
+
+st.caption(
+    "[Dataset Source](https://www.mvtec.com/research-teaching/datasets/mvtec-ad)"
+    " | "
+    "[Dataset License](https://creativecommons.org/licenses/by-nc-sa/4.0/)"
+)
+
+st.caption(
+    "The reference memory bank contains feature vectors derived "
+    "from MVTec AD training images. This demonstration is intended "
+    "for non-commercial educational and research purposes only."
+)
